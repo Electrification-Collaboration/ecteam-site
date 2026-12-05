@@ -52,7 +52,7 @@ Each page of the site is one file called `index.html` inside its own folder; tha
 | `about/index.html` | `/about/` | About page: team photos and names | You |
 | `services/index.html` | `/services/` | Resources page: the homeowner and renter brochures. The menu says "Resources"; the folder keeps its old name so old links still work | You |
 | `contact/index.html` | `/contact/` | Contact page with the ecteam-ask@googlegroups.com email link | You |
-| `styles.css` | — | Colours, fonts, spacing for all pages. Navy `#292a40`, yellow `#f7ec00`, font Poppins | Carefully: a change here changes every page |
+| `styles.css` | — | Colours, fonts, spacing for all pages. Navy `#292a40`, yellow `#f7ec00`, font DM Sans | Carefully: a change here changes every page |
 | `images/` | `/images/…` | Every picture on the site, in one flat folder | Add new pictures here |
 | `HOWTO.md` | — | This guide | Anyone |
 | `EDITING.md` | — | Short how-to for volunteers | Anyone |
@@ -174,7 +174,7 @@ These usually change `styles.css`, so they affect every page. Always check them 
 
 | You want | Example prompt | What Claude changes |
 | --- | --- | --- |
-| A different font | "Switch the site font from Poppins to Inter. Keep the same weights. Show me the home page and About page." | The font import at the top of `styles.css` and the `body` font |
+| A different font | "Switch the site font from DM Sans to Inter. Keep the same weights. Show me the home page and About page." | The font import at the top of `styles.css` and the `body` font |
 | Bigger or smaller text | "The body text is hard to read on a laptop. Make it about 10% larger everywhere, but leave the big banner headline alone." | The base font size in `styles.css` |
 | Headline style | "The banner headlines are all lowercase. Make them Title Case on every page." | The `text-transform` rule on `.hero h1` |
 | Colour tweak | "Make the buttons yellow with navy text instead of navy with white text. Keep the hover darker." | The `.btn` rules, using the existing yellow `#f7ec00` and navy `#292a40` |
@@ -211,7 +211,7 @@ Keep the heading level and styling the same. Show me a preview, then wait for "s
 I'd like to change how [thing: headlines / buttons / body text / spacing / photos] look
 [on every page | only on the [page name] page].
 Currently: [what bothers you]. I want: [what it should look like].
-Stay within the site's navy/yellow colours and Poppins font unless I say otherwise.
+Stay within the site's navy/yellow colours and DM Sans font unless I say otherwise.
 Show me the change at laptop and phone width before committing.
 ```
 

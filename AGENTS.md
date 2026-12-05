@@ -15,7 +15,7 @@ technical work yourself.
   - `about/index.html` — About (team photos)
   - `services/index.html` — Resources (brochures). The folder is called `services` for old links; the menu says "Resources".
   - `contact/index.html` — Contact
-- `styles.css` — all styling. Colours: navy `#292a40`, yellow `#f7ec00`, header grey `#f6f7f8`. Font: Poppins.
+- `styles.css` — all styling. Colours: navy `#292a40`, yellow `#f7ec00`, header grey `#f6f7f8`. Font: DM Sans.
 - `images/` — all pictures, flat folder.
 - `CNAME` — custom domain. Never change or delete it.
 - `HOWTO.md`, `EDITING.md` — volunteer guides. If a change alters how editing works, update `HOWTO.md` too.
