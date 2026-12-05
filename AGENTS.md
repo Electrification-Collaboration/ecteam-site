@@ -18,6 +18,7 @@ technical work yourself.
 - `styles.css` — all styling. Colours: navy `#292a40`, yellow `#f7ec00`, header grey `#f6f7f8`. Font: Poppins.
 - `images/` — all pictures, flat folder.
 - `CNAME` — custom domain. Never change or delete it.
+- `HOWTO.md`, `EDITING.md` — volunteer guides. If a change alters how editing works, update `HOWTO.md` too.
 - `download-images.*`, `images.txt` — one-time migration helpers from WordPress. Leave them alone.
 
 ## Rules for every change

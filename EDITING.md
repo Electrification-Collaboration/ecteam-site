@@ -1,6 +1,7 @@
 # How to update the Electrification Collaboration website
 
 You don't need to know any code. You'll ask Claude to make changes in plain English.
+For the full step-by-step guide (editing by hand or with Claude), see [HOWTO.md](HOWTO.md).
 
 ## One-time setup (about 10 minutes)
 1. Create a free account at github.com and send your username to the site admin so they can invite you.

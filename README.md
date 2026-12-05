@@ -10,4 +10,5 @@ Same URLs as before (`/`, `/about/`, `/services/`, `/contact/`), so existing lin
 4. At your DNS host: `www` CNAME → `<github-user>.github.io`; apex A records → 185.199.108.153 / .109.153 / .110.153 / .111.153.
 
 ## Editing
+Volunteers: start with [HOWTO.md](HOWTO.md).
 Each page is a standalone `index.html`; shared look is in `styles.css`. Header/footer are repeated in each page.
