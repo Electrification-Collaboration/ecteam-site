@@ -1,13 +1,14 @@
 # How to update the Electrification Collaboration website
 
 You don't need to know any code. You'll ask Claude to make changes in plain English.
+For the full step-by-step guide (editing by hand or with Claude), see [HOWTO.md](HOWTO.md).
 
 ## One-time setup (about 10 minutes)
 1. Create a free account at github.com and send your username to the site admin so they can invite you.
 2. Accept the invitation email from GitHub.
 3. Install the Claude desktop app and sign in. Claude Code needs a paid Claude plan.
 4. In the Claude app, open the **Code** tab, connect your GitHub account when asked, and choose the
-   **electrificationcollaboration** repository (the admin will tell you its exact name).
+   **Electrification-Collaboration/ecteam-site** repository.
 
 ## Making a change
 1. Open the Code tab and pick the website repository.
